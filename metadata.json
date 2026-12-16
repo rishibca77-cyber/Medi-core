@@ -1,0 +1,6 @@
+{
+  "name": "MediCore – Advanced Hospital Management System",
+  "description": "Enterprise-grade full-stack MERN Hospital Management System with role-based access control, clinical workflows, pharmacy inventory, laboratory, and billing modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

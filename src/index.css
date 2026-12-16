@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-medicore-primary: #0F766E;
+  --color-medicore-primary-hover: #115E59;
+  --color-medicore-secondary: #0EA5E9;
+  --color-medicore-bg: #F8FAFC;
+  --color-medicore-card: #FFFFFF;
+  --color-medicore-text: #1E293B;
+  --color-medicore-muted: #64748B;
+  --color-medicore-border: #E2E8F0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-medicore-bg);
+    color: var(--color-medicore-text);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  select {
+    outline-color: var(--color-medicore-primary);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
